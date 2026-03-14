@@ -1,0 +1,16 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans
+ http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+ <bean id="student" class="com.klu.skill4.springdi.Student">
+
+  <constructor-arg value="101"/>
+  <constructor-arg value="Student"/>
+  <constructor-arg value="ComputerScience"/>
+  <constructor-arg value="3"/>
+
+ </bean>
+
+</beans>
